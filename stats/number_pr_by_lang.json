@@ -5,14 +5,14 @@
     "total": 793
   },
   "c-cpp": {
-    "closed": 887,
-    "merged": 792,
-    "total": 1026
+    "closed": 888,
+    "merged": 793,
+    "total": 1029
   },
   "go": {
     "closed": 217,
     "merged": 198,
-    "total": 232
+    "total": 233
   },
   "java": {
     "closed": 55,
@@ -35,14 +35,14 @@
     "total": 48
   },
   "python": {
-    "closed": 6789,
-    "merged": 6397,
-    "total": 7122
+    "closed": 6791,
+    "merged": 6399,
+    "total": 7131
   },
   "python-c": {
     "closed": 620,
     "merged": 536,
-    "total": 712
+    "total": 714
   },
   "ruby": {
     "closed": 26,
