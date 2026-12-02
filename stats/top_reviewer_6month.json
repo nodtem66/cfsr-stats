@@ -43,7 +43,7 @@
   },
   "matthewfeickert": {
     "R": 0,
-    "c-cpp": 13,
+    "c-cpp": 14,
     "go": 0,
     "java": 0,
     "julia": 0,
@@ -53,7 +53,7 @@
     "python-c": 5,
     "ruby": 0,
     "rust": 0,
-    "total": 105
+    "total": 106
   },
   "mgorny": {
     "R": 0,
@@ -70,18 +70,18 @@
     "total": 39
   },
   "ocefpaf": {
-    "R": 2,
+    "R": 3,
     "c-cpp": 13,
     "go": 3,
     "java": 0,
     "julia": 0,
     "nodejs": 1,
     "perl": 0,
-    "python": 437,
+    "python": 432,
     "python-c": 10,
     "ruby": 0,
     "rust": 11,
-    "total": 498
+    "total": 495
   },
   "pavelzw": {
     "R": 0,
@@ -105,11 +105,11 @@
     "julia": 0,
     "nodejs": 0,
     "perl": 1,
-    "python": 16,
+    "python": 17,
     "python-c": 6,
     "ruby": 0,
     "rust": 2,
-    "total": 53
+    "total": 54
   },
   "wolfv": {
     "R": 1,

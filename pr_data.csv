@@ -31046,7 +31046,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 32162,Add r-vinecopula recipe,tvatter,True,R;review-requested,danielnachun,2026-02-12 08:23:35+00:00,2026-02-10 13:36:55+00:00,2026-02-12 08:23:35+00:00
 32163,Add r-vinereg recipe,tvatter,True,R;review-requested,danielnachun,2026-02-12 08:22:57+00:00,2026-02-10 13:45:54+00:00,2026-02-12 08:22:57+00:00
 32164,Add recipe for altimetry-io,annesophie-cls,True,review-requested;python,ocefpaf,2026-02-11 14:09:04+00:00,2026-02-10 15:50:51+00:00,2026-02-11 14:09:04+00:00
-32165,Adding `simpleppt`,LouisFaure,False,,,,2026-02-10 16:25:00+00:00,
+32165,Adding `simpleppt`,LouisFaure,False,review-requested;python,,,2026-02-10 16:25:00+00:00,
 32166,Adding pyfect,jCodingStuff,True,staged-recipes;review-requested,ocefpaf,2026-02-11 10:44:06+00:00,2026-02-10 17:24:51+00:00,2026-02-11 10:44:06+00:00
 32167,Add pvapy,daneos,True,review-requested;python-c,xhochy,2026-03-20 11:29:04+00:00,2026-02-10 17:28:53+00:00,2026-03-20 11:29:04+00:00
 32171,adding `livelike` recipe,jGaboardi,True,review-requested;python,ocefpaf,2026-02-10 21:12:48+00:00,2026-02-10 20:35:26+00:00,2026-02-10 21:12:48+00:00
@@ -31565,7 +31565,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 32695,Add recipe for temp_interpolation,ishwar97,False,,,,2026-03-22 16:53:03+00:00,
 32696,add fastar,bollwyvl,True,review-requested;python;rust,xhochy,2026-03-23 14:24:45+00:00,2026-03-22 23:28:19+00:00,2026-03-23 14:24:45+00:00
 32697,Add bsrn,dazhiyang,False,,,,2026-03-23 00:20:57+00:00,
-32698,Add `isaaclab`,diegoferigo,False,,,,2026-03-23 08:50:05+00:00,
+32698,Add `isaaclab`,diegoferigo,False,,,,2026-03-23 08:50:05+00:00,2026-11-30 19:41:11+00:00
 32699,Add recipe for miniaudio,xhochy,True,review-requested;python,ocefpaf,2026-03-23 14:36:27+00:00,2026-03-23 10:17:18+00:00,2026-03-23 14:36:27+00:00
 32700,Refactor PlantSeg to PanSeg,KRiedmiller,False,review-requested;python,,,2026-03-23 10:59:55+00:00,2026-04-01 06:59:45+00:00
 32701,Add r-iq recipe,fgeier,False,,,,2026-03-23 14:13:12+00:00,2026-07-07 13:43:11+00:00
@@ -31620,7 +31620,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 32753,Add lightkube,janjagusch,True,review-requested;python,ocefpaf,2026-03-30 13:41:43+00:00,2026-03-26 15:44:52+00:00,2026-03-30 13:41:43+00:00
 32754,Add Signurlarity ,chaen,True,,chrisburr,2026-03-26 17:03:01+00:00,2026-03-26 16:54:44+00:00,2026-03-26 17:03:01+00:00
 32755,feat: add `stakpak`,salim-b,True,review-requested;rust,synapticarbors,2026-03-26 19:13:34+00:00,2026-03-26 17:38:37+00:00,2026-03-26 19:13:35+00:00
-32756,Add niimath,psadil,False,review-requested;c-cpp,,,2026-03-26 20:28:56+00:00,
+32756,Add niimath,psadil,False,staged-recipes;review-requested;c-cpp,,,2026-03-26 20:28:56+00:00,
 32757,Added guard-core as a package,thewchan,True,staged-recipes;review-requested;python,ocefpaf,2026-03-27 10:03:30+00:00,2026-03-27 01:22:00+00:00,2026-03-27 10:03:30+00:00
 32758,Add tomlplus,CarsonKopec,False,,,,2026-03-27 01:49:51+00:00,
 32759,Adding OpenCode,connor-stewarty,False,,,,2026-03-27 05:46:45+00:00,
@@ -32935,7 +32935,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 34092,Add dcifer,kathrynmurie,True,R;review-requested,mfansler,2026-07-08 18:35:42+00:00,2026-07-06 23:37:03+00:00,2026-07-08 18:35:42+00:00
 34093,Add dateme,timkpaine,True,review-requested;python;rust,ocefpaf,2026-07-08 10:00:26+00:00,2026-07-07 02:23:34+00:00,2026-07-08 10:00:26+00:00
 34094,Add pyimgal,imagejan,False,,,,2026-07-07 06:25:38+00:00,
-34095,Add PQAnalysis and ThermoScreening,galjos,False,staged-recipes;review-requested;python-c,,,2026-07-07 07:05:41+00:00,
+34095,Add PQAnalysis and ThermoScreening,galjos,False,staged-recipes;review-requested;python-c,,,2026-07-07 07:05:41+00:00,2026-12-01 07:17:10+00:00
 34096,Add neurobayescppinterface,utk4r-sh,False,,,,2026-07-07 07:18:15+00:00,2026-07-07 08:45:40+00:00
 34097,Add pysmiles,chrisjonesBSU,False,review-requested;python,,,2026-07-07 09:24:44+00:00,2026-07-07 11:28:21+00:00
 34098,Add cgsmiles,chrisjonesBSU,True,review-requested;python,matthewfeickert,2026-07-07 22:57:22+00:00,2026-07-07 11:44:07+00:00,2026-07-07 22:57:22+00:00
@@ -33885,7 +33885,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35050,Add recipe for ``zlib-state``,pb01ka,True,staged-recipes;review-requested;c-cpp;python,mgorny,2026-10-11 17:01:28+00:00,2026-10-04 15:17:21+00:00,2026-10-11 17:01:28+00:00
 35051,Add cloudflare-cli (cf),pavelzw,True,nodejs;review-requested,pavelzw,2026-10-06 11:41:08+00:00,2026-10-04 16:07:41+00:00,2026-10-06 11:41:08+00:00
 35052,Add forgejo-cli,pavelzw,True,review-requested;rust,xhochy,2026-10-05 07:10:53+00:00,2026-10-04 21:42:49+00:00,2026-10-05 07:10:53+00:00
-35053,Add sz (SZ3) and pysz,ayzk,False,staged-recipes;review-requested;c-cpp;python-c,,,2026-10-05 05:03:35+00:00,
+35053,Adding sz (SZ3) sz-hdf5-plugin and pysz,ayzk,False,staged-recipes;review-requested;c-cpp;python-c,,,2026-10-05 05:03:35+00:00,
 35054,Adding types-grpcio,laurenzlrz,True,,pavelzw,2026-10-05 08:11:44+00:00,2026-10-05 07:13:57+00:00,2026-10-05 08:11:44+00:00
 35055,Add pyaesa 1.3.2,Ike-EDB,False,,,,2026-10-05 08:08:29+00:00,
 35056,Adding the surfs-up package.,LukeBarnard,False,,,,2026-10-05 08:46:58+00:00,
@@ -34013,7 +34013,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35178,Add adanos Python SDK 2.8.0,alexander-schneider,True,review-requested;python,ocefpaf,2026-10-14 20:54:32+00:00,2026-10-13 20:49:57+00:00,2026-10-14 20:54:32+00:00
 35179,Adding xbuild,freakboy3742,True,review-requested;python,synapticarbors,2026-10-23 17:44:48+00:00,2026-10-13 22:41:44+00:00,2026-10-23 17:44:48+00:00
 35180,Add recipe for google-cloud-os-config,soapy1,True,review-requested;python,isuruf,2026-10-14 16:07:02+00:00,2026-10-14 05:46:07+00:00,2026-10-14 16:07:02+00:00
-35181,Add antibody-utils,benjaminhwilliams,False,staged-recipes;review-requested;python,,,2026-10-14 09:46:35+00:00,
+35181,Add antibody-utils,benjaminhwilliams,False,staged-recipes;review-requested;python,,,2026-10-14 09:46:35+00:00,2026-12-01 14:29:36+00:00
 35182,Add llama-roofline,manunicholasjacob,False,review-requested;python,,,2026-10-14 11:55:51+00:00,
 35183,Add esgprep 3.4.0,cofinoa,True,review-requested;python,ocefpaf,2026-10-14 20:14:37+00:00,2026-10-14 12:10:18+00:00,2026-10-14 20:14:37+00:00
 35184,Adding zfls,emanspeaks,False,staged-recipes;review-requested;c-cpp,,,2026-10-14 14:37:58+00:00,
@@ -34039,7 +34039,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35204,Add dtmb-sdr 0.4.3 recipe,ningzichun,False,review-requested;python-c,,,2026-10-15 10:47:20+00:00,
 35205,Add bernstein,chernistry,False,review-requested;python,,,2026-10-15 16:59:43+00:00,
 35206,Added recipes for google-cloud-asset and google-cloud-access-context-manager,pb01ka,True,staged-recipes;review-requested;python,mgorny,2026-10-26 19:43:31+00:00,2026-10-15 17:18:15+00:00,2026-10-26 19:43:31+00:00
-35207,Add libdaqp,dmeoli,False,review-requested;c-cpp,,,2026-10-15 17:18:57+00:00,
+35207,Add libdaqp,dmeoli,False,staged-recipes;review-requested;c-cpp,,,2026-10-15 17:18:57+00:00,
 35208,Add snowflake-legacy,killua156,False,review-requested;python,,,2026-10-15 18:19:44+00:00,2026-11-19 06:53:15+00:00
 35209,Add manimgx manimgx-fonts and manimgx-fonts-cjk,pavelzw,False,,,,2026-10-15 22:43:47+00:00,
 35210,Add pcodec,Hoeze,True,review-requested;python;rust,ocefpaf,2026-10-16 16:30:54+00:00,2026-10-15 23:07:18+00:00,2026-10-16 16:30:55+00:00
@@ -34061,7 +34061,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35226,Add recipe for ``pm4y``,pb01ka,True,staged-recipes;review-requested;python,mgorny,2026-10-26 17:03:37+00:00,2026-10-16 17:25:36+00:00,2026-10-26 17:03:37+00:00
 35227,Add fast-tsp recipe,pmrv,False,review-requested;python-c,,,2026-10-16 18:29:14+00:00,
 35228,Add r-vapour,matthewfeickert,True,R;staged-recipes;review-requested,danielnachun,2026-11-09 17:52:52+00:00,2026-10-16 18:37:41+00:00,2026-11-09 17:52:53+00:00
-35229,Add gridpin and gridpin-mcp,gridpin-reserve,False,review-requested;rust,,,2026-10-16 19:58:11+00:00,
+35229,Add gridpin and gridpin-mcp,gridpin-reserve,False,review-requested;rust;python-rust,,,2026-10-16 19:58:11+00:00,
 35230,Add sharpapi,sharpapi-io,False,review-requested;python,,,2026-10-16 20:11:39+00:00,
 35231,Add typeline,clintval,True,review-requested;python,ocefpaf,2026-10-18 19:14:02+00:00,2026-10-17 01:01:27+00:00,2026-10-18 19:14:02+00:00
 35232,Add spillsort,clintval,False,review-requested;python;python-c,,,2026-10-17 01:01:42+00:00,
@@ -34552,7 +34552,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35722,Add nabla a tool to efficiently find the Longest Common Subsequence (LCS) between two files containing record or text sequences,CNHume,False,,,,2026-11-18 06:24:37+00:00,2026-11-23 14:56:32+00:00
 35723,Add movoa 0.1.0,hanshs474,False,,,,2026-11-18 08:01:22+00:00,
 35724,Add mawk,nh13,False,,,,2026-11-18 08:44:45+00:00,
-35725,Add r-bat recipe,PaulineSGN,False,R;staged-recipes;review-requested,,,2026-11-18 09:46:54+00:00,
+35725,Add r-bat recipe,PaulineSGN,True,R;staged-recipes;review-requested,ocefpaf,2026-12-01 11:33:28+00:00,2026-11-18 09:46:54+00:00,2026-12-01 11:33:28+00:00
 35726,Add flexiblas,HaoZeke,False,staged-recipes;review-requested;c-cpp,,,2026-11-18 10:58:32+00:00,
 35727,Add morphogen,jdirr,False,staged-recipes;review-requested;python,,,2026-11-18 11:29:20+00:00,
 35728,Add alexandria and act-utilities,dspoel,False,staged-recipes;review-requested;c-cpp,,,2026-11-18 11:43:24+00:00,
@@ -34583,11 +34583,11 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35753,Add emaki,hanshs474,False,,,,2026-11-20 11:46:49+00:00,
 35754,Add recipe for library-skills,m-rossi,False,review-requested;python,,,2026-11-20 11:51:33+00:00,
 35755,Add recipe for aiida-dlpoly,BTSpeake,True,review-requested;python,ocefpaf,2026-11-23 10:33:24+00:00,2026-11-20 11:51:52+00:00,2026-11-23 10:33:24+00:00
-35756,Add recipe for ``arize-otel``,pb01ka,False,review-requested;python,,,2026-11-20 11:54:47+00:00,
+35756,Add recipe for ``arize-otel``,pb01ka,False,staged-recipes;review-requested;python,,,2026-11-20 11:54:47+00:00,
 35757,Add recipe for fastapi-cloud-cli and required dependencies,jsmolic,False,review-requested;python,,,2026-11-20 12:13:37+00:00,
 35758,Add browser-harness v0.1.13 and fetch-use v0.4.0,eunos-1128,False,staged-recipes;review-requested;python,,,2026-11-20 16:49:01+00:00,
 35759,Add firecrawl-anydoc v0.2.4,eunos-1128,False,staged-recipes;review-requested;python-rust,,,2026-11-20 16:55:58+00:00,
-35760,Add recipes for ``chonkie`` ``chonkie-core`` and ``tokie``,pb01ka,False,review-requested;python;rust;python-rust,,,2026-11-20 17:00:53+00:00,
+35760,Add recipes for ``chonkie`` ``chonkie-core`` and ``tokie``,pb01ka,False,staged-recipes;review-requested;python;rust;python-rust,,,2026-11-20 17:00:53+00:00,
 35761,Add CodeClaw 0.4.6,ychampion,False,review-requested;python,,,2026-11-20 17:04:35+00:00,
 35762,Add open-gopro,roaldarbol,False,,,,2026-11-20 18:00:10+00:00,
 35763,Validate local build selection and initialize the macOS SDK cache,ychampion,False,,,,2026-11-20 18:00:20+00:00,
@@ -34625,7 +34625,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35795,Add recipe for pytest-aioresponses,jsmolic,True,review-requested;python,ocefpaf,2026-11-24 13:14:02+00:00,2026-11-23 12:00:43+00:00,2026-11-24 13:14:02+00:00
 35796,Add recipe for pytest-responses,jsmolic,True,review-requested;python,ocefpaf,2026-11-23 12:28:08+00:00,2026-11-23 12:09:17+00:00,2026-11-23 12:28:08+00:00
 35797,Add recipe for pytest-print,jsmolic,True,review-requested;python,ocefpaf,2026-11-23 12:29:21+00:00,2026-11-23 12:15:12+00:00,2026-11-23 12:29:21+00:00
-35798,Add recipes for ``ciscoconfparse2`` ``hier-config`` and ``macaddress``,pb01ka,False,review-requested;python,,,2026-11-23 12:15:26+00:00,
+35798,Add recipes for ``ciscoconfparse2`` ``hier-config`` and ``macaddress``,pb01ka,False,staged-recipes;review-requested;python,,,2026-11-23 12:15:26+00:00,
 35799,Add recipe for python-graphql-client,jsmolic,True,review-requested;python,ocefpaf,2026-11-23 18:24:57+00:00,2026-11-23 13:09:04+00:00,2026-11-23 18:24:57+00:00
 35800,Add recipe for python-redis-lock,jsmolic,True,review-requested;python,ocefpaf,2026-11-23 18:24:29+00:00,2026-11-23 13:20:30+00:00,2026-11-23 18:24:29+00:00
 35801,Add calibrain,orabe,False,review-requested;python,,,2026-11-23 14:14:28+00:00,
@@ -34658,7 +34658,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35829,Adding py-hydroweb,pjtys,False,,,,2026-11-25 11:03:08+00:00,
 35830,Add recipes for openinference-instrumentation-google-adk openinference-instrumentation-google-genai and openinference-instrumentation-litellm,jsmolic,False,,,,2026-11-25 12:42:11+00:00,
 35831,Add platformdirs,jan-janssen,False,staged-recipes;review-requested;python,,,2026-11-25 12:43:18+00:00,2026-11-25 13:00:28+00:00
-35832,Adding smf-solver,danlil240,False,staged-recipes;review-requested,,,2026-11-25 13:26:25+00:00,
+35832,Adding smf-solver,danlil240,False,staged-recipes;review-requested;c-cpp,,,2026-11-25 13:26:25+00:00,
 35833,Add physionet,larsoner,True,review-requested;python,ocefpaf,2026-11-26 11:02:26+00:00,2026-11-25 14:02:42+00:00,2026-11-26 11:02:26+00:00
 35834,Add espeak-ng espeakng-loader and kokoro,pavelzw,False,,,,2026-11-25 14:47:01+00:00,
 35835,Adding figuratively,abhishekLHCb-CERN,False,staged-recipes;review-requested,,,2026-11-25 15:06:10+00:00,
@@ -34680,7 +34680,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35851,Adding iotaudit,emirmrkaljevic,False,staged-recipes;review-requested,,,2026-11-26 07:34:46+00:00,
 35852,Add recipe for ``duckdb-extensions``,pb01ka,False,review-requested;python,,,2026-11-26 12:40:39+00:00,
 35853,Add lifefrom-units,caraulani,False,review-requested;python,,,2026-11-26 17:29:49+00:00,
-35854,Add stablehlo,isuruf,False,review-requested;c-cpp,,,2026-11-26 21:17:35+00:00,
+35854,Add stablehlo,isuruf,True,review-requested;c-cpp,traversaro,2026-12-01 12:45:24+00:00,2026-11-26 21:17:35+00:00,2026-12-01 12:45:24+00:00
 35855,Lidarforfuel,Marie59,False,,,,2026-11-27 08:47:17+00:00,
 35856,Add bilt,j-emberton,False,review-requested;python-rust,,,2026-11-27 10:01:46+00:00,
 35857,Add precice-adapter-schema.,GandotraDiya,False,review-requested;python,,,2026-11-27 12:38:13+00:00,
@@ -34688,7 +34688,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35859,Add recipe for otf2 with libotf2 and libotf2-devel outputs,traversaro,False,staged-recipes;review-requested;c-cpp,,,2026-11-27 14:17:18+00:00,
 35860,Resubmit security as python-security,jaimergp,True,,jaimergp,2026-11-27 16:52:57+00:00,2026-11-27 14:35:14+00:00,2026-11-27 16:52:57+00:00
 35861,Add rccl feedstock with librccl and librccl-devel outputs,traversaro,False,,,,2026-11-27 15:17:56+00:00,
-35862,Add rocwmma feedstock with librocwmma-devel output,traversaro,False,staged-recipes;review-requested;c-cpp,,,2026-11-27 15:30:51+00:00,
+35862,Add rocwmma feedstock with librocwmma-devel output,traversaro,True,staged-recipes;review-requested;c-cpp,zklaus,2026-12-01 11:19:19+00:00,2026-11-27 15:30:51+00:00,2026-12-01 11:19:19+00:00
 35863,Adding kubectl-oidc-login,AlexanderDinnebierQC,True,,pavelzw,2026-11-28 18:26:02+00:00,2026-11-27 15:39:04+00:00,2026-11-28 18:26:02+00:00
 35864,Add recipe for `composable-kernel`,flferretti,False,review-requested;c-cpp,,,2026-11-27 16:01:46+00:00,
 35865,Add recipe for hipBLASLt,flferretti,False,,,,2026-11-27 16:18:06+00:00,
@@ -34699,11 +34699,11 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35870,Add recipe for llm-visuals,p-vdp,False,review-requested;python;rust,,,2026-11-27 22:31:11+00:00,
 35871,Adding cluey,rbturnbull,False,staged-recipes;review-requested,,,2026-11-28 00:30:04+00:00,
 35872,Add solidcraft recipe,oursland,True,review-requested;python-rust,wolfv,2026-11-30 06:11:13+00:00,2026-11-28 01:44:10+00:00,2026-11-30 06:11:13+00:00
-35873,Add CCTZ 2.5,c8ef,False,review-requested;c-cpp,,,2026-11-28 09:24:57+00:00,
+35873,Add CCTZ 2.5,c8ef,False,staged-recipes;review-requested;c-cpp,,,2026-11-28 09:24:57+00:00,
 35874,Add unviz - a visualizer of McStas instruments,Lomholy,False,review-requested;python,,,2026-11-28 11:39:43+00:00,
 35875,Add recipe for `rocmlir`,flferretti,False,review-requested;c-cpp,,,2026-11-28 12:47:02+00:00,
 35876,Add r-crstools,dramanica,False,R;review-requested,,,2026-11-28 13:44:04+00:00,
-35877,Add openhands-sdk v1.63.1,eunos-1128,False,staged-recipes;review-requested;python,,,2026-11-28 15:01:43+00:00,
+35877,Add openhands-sdk v1.63.1,eunos-1128,True,staged-recipes;review-requested;python,traversaro,2026-12-01 14:13:14+00:00,2026-11-28 15:01:43+00:00,2026-12-01 14:13:14+00:00
 35878,Add multifunctional and bw_simapro_csv,simonvanlierde,False,review-requested;python,,,2026-11-28 16:23:20+00:00,
 35879,Add tom-swe v1.0.3,eunos-1128,False,staged-recipes;review-requested;python,,,2026-11-28 16:28:33+00:00,
 35880,Add browser-use v1.0.9 and browser-use-sdk v2.0.15,eunos-1128,False,staged-recipes;review-requested;python,,,2026-11-28 17:22:55+00:00,
@@ -34730,9 +34730,9 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35901,Add hdf5-plugins: HDF Group HDF5 filter plugins one package each,hmaarrfk,False,,,,2026-11-30 01:52:57+00:00,
 35902,Add nutanix-prism-common 0.7.0,spyroot,False,review-requested;python,,,2026-11-30 02:19:11+00:00,
 35903,Add peptide-reconstitution-calc,nexa-peptides,False,,,,2026-11-30 03:00:48+00:00,
-35904,Add bshoshany-thread-pool,bshoshany,False,review-requested;c-cpp,,,2026-11-30 03:02:51+00:00,
+35904,Add bshoshany-thread-pool,bshoshany,True,review-requested;c-cpp,matthewfeickert,2026-12-01 21:09:53+00:00,2026-11-30 03:02:51+00:00,2026-12-01 21:09:53+00:00
 35905,Add automl-studio,MainTechAI,False,,,,2026-11-30 08:52:11+00:00,
-35906,Add splash (llm inference engine),cbourjau,False,,,,2026-11-30 10:20:26+00:00,
+35906,Add splash (llm inference engine),cbourjau,False,review-requested;c-cpp,,,2026-11-30 10:20:26+00:00,
 35907,Add pakdata,junaidaslam2006,False,staged-recipes;review-requested,,,2026-11-30 11:34:35+00:00,
 35909,Add pylimma,john-mulvey,True,review-requested;python,ocefpaf,2026-11-30 16:02:49+00:00,2026-11-30 14:22:23+00:00,2026-11-30 16:02:49+00:00
 35910,Add opencsg clipper2 and libmanifold,roaldarbol,False,,,,2026-11-30 15:02:35+00:00,
@@ -34740,4 +34740,22 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35912,Add scotty-beam-tracing,valerian-chen,False,review-requested;python,,,2026-11-30 16:01:56+00:00,
 35913,add go-pmtiles,bollwyvl,False,review-requested;go,,,2026-11-30 17:29:34+00:00,
 35914,Add gh-contrib-report recipe,limacca1978,False,review-requested;python,,,2026-11-30 17:35:26+00:00,
-35915,Adding jourtempo,croissantecom-star,False,,,,2026-11-30 18:22:39+00:00,
+35915,Adding jourtempo,croissantecom-star,False,staged-recipes;review-requested,,,2026-11-30 18:22:39+00:00,
+35916,Add ferreus rbf,RomFloreani,False,review-requested;python-rust,,,2026-11-30 19:18:05+00:00,
+35917,Add circuit-quantization,eliweissler,False,staged-recipes;review-requested;python,,,2026-11-30 20:15:09+00:00,
+35918,Add another-redis-desktop-manager,isuruf,False,nodejs;review-requested,,,2026-11-30 23:33:25+00:00,
+35919,add fdoc,jacobwilliams,False,staged-recipes;review-requested,,,2026-12-01 03:24:01+00:00,
+35920,Add nodecode recipe,ThomShark,False,review-requested;python,,,2026-12-01 06:17:10+00:00,
+35921,Add socialmediascraper-mcp 0.1.1,aistudio12,False,,,,2026-12-01 10:31:11+00:00,
+35922,Add recipe for opentelemetry-test-utils,jsmolic,False,,,,2026-12-01 12:58:54+00:00,
+35923,Add nicopal recipe,nicolastharaud,True,staged-recipes;review-requested,ocefpaf,2026-12-01 13:39:18+00:00,2026-12-01 13:18:14+00:00,2026-12-01 13:39:18+00:00
+35924,Add r-boldconnectr recipe,PaulineSGN,False,R;review-requested,,,2026-12-01 13:59:06+00:00,
+35925,Add atomeye atomeye-widget and pyleri,jameskermode,False,review-requested;python-c,,,2026-12-01 15:34:25+00:00,
+35926,Add recipe for `vllm-metal`,flferretti,False,review-requested;c-cpp,,,2026-12-01 16:08:10+00:00,
+35927,Add recipe for `jax-mps`,flferretti,False,review-requested;c-cpp,,,2026-12-01 16:29:06+00:00,
+35928,initial recipe commit for RSAbs,radwinskis,False,,,,2026-12-01 16:48:39+00:00,
+35929,Add crossbridge package,finsberg,False,review-requested;python,,,2026-12-01 17:43:17+00:00,
+35930,Add pyiraspa,dubbelda,True,staged-recipes;review-requested;python,ocefpaf,2026-12-01 19:24:11+00:00,2026-12-01 18:45:23+00:00,2026-12-01 19:24:12+00:00
+35931,Add cavotf,amiraminitamu,False,review-requested;python,,,2026-12-01 23:01:34+00:00,
+35932,Add `flashinfer-cubin`,shermansiu,False,,,,2026-12-01 23:34:35+00:00,
+35933,Add `flashinfer-jit-cache`,shermansiu,False,,,,2026-12-01 23:34:39+00:00,

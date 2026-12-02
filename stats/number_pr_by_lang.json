@@ -1,13 +1,13 @@
 {
   "R": {
-    "closed": 762,
-    "merged": 701,
-    "total": 793
+    "closed": 763,
+    "merged": 702,
+    "total": 794
   },
   "c-cpp": {
-    "closed": 888,
-    "merged": 793,
-    "total": 1029
+    "closed": 891,
+    "merged": 796,
+    "total": 1033
   },
   "go": {
     "closed": 217,
@@ -27,7 +27,7 @@
   "nodejs": {
     "closed": 136,
     "merged": 87,
-    "total": 151
+    "total": 152
   },
   "perl": {
     "closed": 45,
@@ -35,14 +35,14 @@
     "total": 48
   },
   "python": {
-    "closed": 6791,
-    "merged": 6399,
-    "total": 7131
+    "closed": 6794,
+    "merged": 6401,
+    "total": 7137
   },
   "python-c": {
-    "closed": 620,
+    "closed": 621,
     "merged": 536,
-    "total": 714
+    "total": 715
   },
   "ruby": {
     "closed": 26,
