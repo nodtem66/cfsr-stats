@@ -33069,7 +33069,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 34227,Add aiohttp-fast-zlib needed for ccxt package,MementoRC,True,review-requested;python,isuruf,2026-07-30 15:34:18+00:00,2026-07-17 19:53:20+00:00,2026-07-30 15:34:18+00:00
 34228,Add bioformats2raw,Darlokt,True,staged-recipes;review-requested;java,bgruening,2026-07-27 15:11:50+00:00,2026-07-17 20:08:23+00:00,2026-07-27 15:11:50+00:00
 34229,Add pgqueuer,killua156,True,review-requested;python,isuruf,2026-07-21 16:33:42+00:00,2026-07-17 20:35:05+00:00,2026-07-21 16:33:42+00:00
-34230,Add TRIQS 4.0 application recipes,Wentzell,False,review-requested;c-cpp;python-c,,,2026-07-17 21:54:20+00:00,
+34230,Add TRIQS 4.0 application recipes,Wentzell,True,review-requested;c-cpp;python-c,isuruf,2026-12-04 20:49:45+00:00,2026-07-17 21:54:20+00:00,2026-12-04 20:49:45+00:00
 34231,Add qadwaitadecorations recipe (Qt6),hmaarrfk,True,,hmaarrfk,2026-07-18 03:07:41+00:00,2026-07-17 22:10:29+00:00,2026-07-18 03:07:41+00:00
 34232,Add pam-stubs: link-time PAM stub with system PAM at runtime,hmaarrfk,True,review-requested;c-cpp,hmaarrfk,2026-08-03 02:01:42+00:00,2026-07-18 03:10:43+00:00,2026-08-03 02:01:42+00:00
 34233,Add bashkit recipe,RogerHYang,False,review-requested;python;rust,,,2026-07-18 05:07:22+00:00,
@@ -34565,7 +34565,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35735,Add bayesline,eXtremeGravityInstitute,False,review-requested;python,,,2026-11-19 11:00:46+00:00,
 35736,Add pyccapt,jan-janssen,True,staged-recipes;review-requested;python,synapticarbors,2026-11-21 14:14:04+00:00,2026-11-19 11:07:31+00:00,2026-11-21 14:14:04+00:00
 35737,Add font-jetbrains-mono,pavelzw,True,staged-recipes;review-requested,pavelzw,2026-11-19 14:36:50+00:00,2026-11-19 12:59:45+00:00,2026-11-19 14:36:51+00:00
-35738,Add package anytext,davidbrochart,False,review-requested;python,,,2026-11-19 13:13:46+00:00,
+35738,Add package anytext,davidbrochart,True,review-requested;python,wolfv,2026-12-04 16:03:44+00:00,2026-11-19 13:13:46+00:00,2026-12-04 16:03:44+00:00
 35739,Add lazyfwd,moritzwilksch,True,,pavelzw,2026-11-19 17:02:14+00:00,2026-11-19 16:38:55+00:00,2026-11-19 17:02:14+00:00
 35740,Add certbot-dns-desec,Hoeze,True,review-requested;python,ocefpaf,2026-11-23 10:11:06+00:00,2026-11-19 18:32:32+00:00,2026-11-23 10:11:06+00:00
 35741,Add normet,songnku,False,,,,2026-11-19 21:16:58+00:00,
@@ -34601,7 +34601,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35771,Add ping3 recipe,soapy1,True,,ocefpaf,2026-11-29 16:53:05+00:00,2026-11-20 20:54:40+00:00,2026-11-29 16:53:05+00:00
 35772,Add zope extensionclass acquisition persistence accesscontrol multimapping and documenttemplate,killua156,False,review-requested;python-c,,,2026-11-20 22:03:21+00:00,2026-11-24 04:33:19+00:00
 35773,Added greybox as a package,thewchan,False,staged-recipes;review-requested;python-c,,,2026-11-20 22:16:53+00:00,
-35774,Add `quickjs-ng` and `pymcurl`,dhirschfeld,False,review-requested;python-c,,,2026-11-20 22:59:47+00:00,
+35774,Add `quickjs-ng` and `pymcurl`,dhirschfeld,False,staged-recipes;review-requested;python-c,,,2026-11-20 22:59:47+00:00,
 35775,Add libojph,hmaarrfk,True,,hmaarrfk,2026-11-21 03:56:11+00:00,2026-11-21 02:24:10+00:00,2026-11-21 03:56:11+00:00
 35776,Add jpeg2000-hdf5-plugin,hmaarrfk,True,,hmaarrfk,2026-11-21 17:18:56+00:00,2026-11-21 05:32:18+00:00,2026-11-21 17:18:56+00:00
 35777,Add grobx,code1-de,False,staged-recipes;review-requested;python-rust,,,2026-11-21 14:41:06+00:00,
@@ -34651,7 +34651,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35822,Add recipe for adk-mongodb-session,jsmolic,True,review-requested;python,ocefpaf,2026-11-25 10:06:15+00:00,2026-11-24 15:04:53+00:00,2026-11-25 10:06:15+00:00
 35823,Add `FRE-NCtools` 2026.01.02,ilaflott,False,review-requested;c-cpp,,,2026-11-24 20:53:55+00:00,
 35824,Add ocaml-base ocaml-stdio ocaml-intrinsics-kernel ocaml-ppx-optcomp ocaml-ppx-devtools-optcomp,MementoRC,True,review-requested;c-cpp,wolfv,2026-11-27 07:35:57+00:00,2026-11-24 21:17:34+00:00,2026-11-27 07:35:57+00:00
-35825,Add designcraft-cli,lsetiawan,False,review-requested;rust,,,2026-11-25 04:45:25+00:00,
+35825,Add designcraft-cli,lsetiawan,False,review-requested;rust,,,2026-11-25 04:45:25+00:00,2026-12-04 17:57:38+00:00
 35826,Add fst,jan-janssen,True,staged-recipes;review-requested;python,ocefpaf,2026-11-25 10:08:47+00:00,2026-11-25 06:01:50+00:00,2026-11-25 10:08:47+00:00
 35827,Add pfst,jan-janssen,True,staged-recipes;review-requested;python,ocefpaf,2026-11-25 10:10:06+00:00,2026-11-25 06:37:17+00:00,2026-11-25 10:10:07+00:00
 35828,Adding omniearth,lokeshsk,False,staged-recipes;review-requested,,,2026-11-25 10:07:55+00:00,
@@ -34675,7 +34675,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35846,Add jsonata-python and semantic-schemas,jan-janssen,False,staged-recipes;review-requested;python,,,2026-11-25 19:49:38+00:00,
 35847,Add cascadio,rshanor,False,review-requested;python-c,,,2026-11-25 23:01:12+00:00,
 35848,Add recipe: ozon-sdk-pro,eminsk,False,review-requested;python,,,2026-11-26 01:04:30+00:00,
-35849,Add buildpacks,XhstormR,False,review-requested;go,,,2026-11-26 04:18:00+00:00,
+35849,Add buildpacks,XhstormR,False,staged-recipes;review-requested;go,,,2026-11-26 04:18:00+00:00,
 35850,Conda package for gdar-orbit,avalentino,False,review-requested;python,,,2026-11-26 06:58:30+00:00,
 35851,Adding iotaudit,emirmrkaljevic,False,staged-recipes;review-requested,,,2026-11-26 07:34:46+00:00,
 35852,Add recipe for ``duckdb-extensions``,pb01ka,False,review-requested;python,,,2026-11-26 12:40:39+00:00,
@@ -34760,14 +34760,14 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35932,Add `flashinfer-cubin`,shermansiu,False,,,,2026-12-01 23:34:35+00:00,
 35933,Add `flashinfer-jit-cache`,shermansiu,False,,,,2026-12-01 23:34:39+00:00,
 35934,Add splitstree,husonlab,False,staged-recipes;review-requested,,,2026-12-02 07:07:38+00:00,
-35935,Add recipe for `rocprofiler-register`,flferretti,False,review-requested;c-cpp,,,2026-12-02 09:22:41+00:00,
+35935,Add recipe for `rocprofiler-register`,flferretti,True,review-requested;c-cpp,traversaro,2026-12-05 05:36:40+00:00,2026-12-02 09:22:41+00:00,2026-12-05 05:36:40+00:00
 35936,Add tommos,lang-m,False,review-requested;python,,,2026-12-02 10:39:03+00:00,
 35937,Adding fuck-data-brokers,gary23w,False,review-requested;python,,,2026-12-02 11:14:51+00:00,
 35938,Add pytest-queryguard,MaciejZiel,False,,,,2026-12-02 11:50:35+00:00,
 35939,Adding fts4 package,chaen,False,review-requested;python,,,2026-12-02 16:16:20+00:00,
 35940,Adding panelist,costantinoai,False,,,,2026-12-02 16:27:14+00:00,
 35941,Add elliptic-curve-databases graph-databases and polytope-databases,isuruf,False,review-requested;python,,,2026-12-02 16:49:38+00:00,
-35942,Add libufbx 0.23.1,jeongseok-meta,False,review-requested;c-cpp,,,2026-12-02 16:55:13+00:00,
+35942,Add libufbx 0.23.2,jeongseok-meta,False,review-requested;c-cpp,,,2026-12-02 16:55:13+00:00,
 35943,Add ras-trx,tayden,False,review-requested;rust,,,2026-12-02 17:18:19+00:00,
 35944,Add r-artool v0.11.2,gallardoalba,False,R;review-requested,,,2026-12-02 17:57:01+00:00,
 35945,Adding `uwtools`,ilaflott,True,review-requested;python,ocefpaf,2026-12-03 16:10:11+00:00,2026-12-02 17:57:44+00:00,2026-12-03 16:10:11+00:00
@@ -34789,12 +34789,26 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 35961,Add anest-asyncio,MementoRC,False,review-requested;python,,,2026-12-03 16:46:02+00:00,2026-12-03 22:27:34+00:00
 35962,Add squawk,ytausch,True,review-requested;rust,pavelzw,2026-12-03 17:45:49+00:00,2026-12-03 17:15:54+00:00,2026-12-03 17:45:49+00:00
 35963,Add molsysforge,X0bang,False,staged-recipes;review-requested;python,,,2026-12-03 17:20:49+00:00,
-35964,Add recipe for krishiv,jsmolic,False,,,,2026-12-03 17:30:16+00:00,
+35964,Add recipe for krishiv,jsmolic,False,review-requested;python-rust,,,2026-12-03 17:30:16+00:00,
 35965,Add librtmidi,travishathaway,False,review-requested;c-cpp,,,2026-12-03 18:56:09+00:00,
 35966,Add tree-sitter-css tree-sitter-html and tree-sitter-toml,killua156,False,review-requested;python-c,,,2026-12-04 01:42:17+00:00,
 35967,Add recipe rginstanton,HaoZeke,False,,,,2026-12-04 01:49:17+00:00,
 35968,Add ssh2gui,rezakj,False,,,,2026-12-04 01:51:46+00:00,
 35969,Add recipe readcon,HaoZeke,False,,,,2026-12-04 01:55:18+00:00,
 35970,Add pyto3d,GeoLarryLai,False,,,,2026-12-04 05:46:25+00:00,
-35972,Add wasi-compiler-rt,jschueller,False,,,,2026-12-04 08:11:39+00:00,
+35972,Add wasi-compiler-rt,jschueller,False,,,,2026-12-04 08:11:39+00:00,2026-12-04 16:53:48+00:00
 35973,Add qt6-httpserver,jschueller,False,,,,2026-12-04 14:14:51+00:00,
+35974,Adding Python Package: httpx2-negotiate-sspi,achapkowski,False,review-requested;python,,,2026-12-04 15:47:33+00:00,
+35975,Adding cfapyx,bouweandela,False,review-requested;python,,,2026-12-04 16:28:03+00:00,
+35976,Add fewspy,DanielTollenaar,False,,,,2026-12-04 18:31:07+00:00,
+35977,Add fastatomstruct package,jan-janssen,False,,,,2026-12-04 18:55:51+00:00,
+35978,Add prodimopy,chrab,False,staged-recipes;review-requested;python,,,2026-12-04 19:21:44+00:00,
+35979,Add r-fnonlinear,mschilli87,False,R;review-requested,,,2026-12-04 20:02:34+00:00,
+35980,Adding hyperion-dust,astrofrog,False,review-requested;python,,,2026-12-04 22:56:02+00:00,
+35981,Add OpenGeoToolkit 0.4.0,topdstearns,False,review-requested;python,,,2026-12-04 23:39:59+00:00,
+35982,Adding rvlrs,nikhilmilind,False,review-requested;python,,,2026-12-05 00:30:25+00:00,
+35983,Add pypublicdecompwt,sbrodehl,False,review-requested;c-cpp,,,2026-12-05 12:51:56+00:00,
+35984,Add cardiac-coordinates,finsberg,False,,,,2026-12-05 13:07:35+00:00,
+35985,Add ovasm 1.2.1,forageseed,False,review-requested;rust,,,2026-12-05 13:33:49+00:00,
+35986,Add torch-sim-atomistic,jan-janssen,False,,,,2026-12-05 13:34:03+00:00,
+35987,Add stabilo,rfonod,False,,,,2026-12-05 14:05:04+00:00,
