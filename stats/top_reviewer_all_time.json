@@ -128,7 +128,7 @@
   "xhochy": {
     "R": 88,
     "c-cpp": 176,
-    "go": 79,
+    "go": 80,
     "java": 17,
     "julia": 0,
     "nodejs": 46,
@@ -137,6 +137,6 @@
     "python-c": 143,
     "ruby": 1,
     "rust": 126,
-    "total": 2149
+    "total": 2150
   }
 }
