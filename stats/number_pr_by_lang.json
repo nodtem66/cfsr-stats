@@ -5,14 +5,14 @@
     "total": 796
   },
   "c-cpp": {
-    "closed": 903,
-    "merged": 808,
-    "total": 1041
+    "closed": 906,
+    "merged": 811,
+    "total": 1046
   },
   "go": {
-    "closed": 219,
-    "merged": 200,
-    "total": 234
+    "closed": 221,
+    "merged": 202,
+    "total": 235
   },
   "java": {
     "closed": 56,
@@ -25,8 +25,8 @@
     "total": 8
   },
   "nodejs": {
-    "closed": 138,
-    "merged": 89,
+    "closed": 140,
+    "merged": 91,
     "total": 152
   },
   "perl": {
@@ -35,13 +35,13 @@
     "total": 48
   },
   "python": {
-    "closed": 6818,
-    "merged": 6422,
-    "total": 7186
+    "closed": 6824,
+    "merged": 6428,
+    "total": 7201
   },
   "python-c": {
-    "closed": 628,
-    "merged": 541,
+    "closed": 630,
+    "merged": 543,
     "total": 719
   },
   "ruby": {
@@ -50,7 +50,7 @@
     "total": 26
   },
   "rust": {
-    "closed": 484,
+    "closed": 485,
     "merged": 455,
     "total": 538
   }
