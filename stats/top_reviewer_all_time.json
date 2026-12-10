@@ -21,11 +21,11 @@
     "julia": 0,
     "nodejs": 0,
     "perl": 7,
-    "python": 37,
+    "python": 38,
     "python-c": 2,
     "ruby": 0,
-    "rust": 0,
-    "total": 968
+    "rust": 1,
+    "total": 970
   },
   "cbrueffer": {
     "R": 119,
