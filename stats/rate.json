@@ -50,8 +50,8 @@
   "2023": {
     "acceptance": 2391,
     "acceptance_rate": 6.56,
-    "submission": 2471,
-    "submission_rate": 6.78
+    "submission": 2470,
+    "submission_rate": 6.77
   },
   "2024": {
     "acceptance": 2873,
@@ -62,13 +62,13 @@
   "2025": {
     "acceptance": 2296,
     "acceptance_rate": 6.29,
-    "submission": 2507,
-    "submission_rate": 6.87
+    "submission": 2505,
+    "submission_rate": 6.86
   },
   "2026": {
-    "acceptance": 2642,
-    "acceptance_rate": 7.66,
-    "submission": 3750,
-    "submission_rate": 10.88
+    "acceptance": 2643,
+    "acceptance_rate": 7.64,
+    "submission": 3751,
+    "submission_rate": 10.85
   }
 }
