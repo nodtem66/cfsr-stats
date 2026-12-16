@@ -5,9 +5,9 @@
     "total": 796
   },
   "c-cpp": {
-    "closed": 913,
-    "merged": 818,
-    "total": 1054
+    "closed": 916,
+    "merged": 821,
+    "total": 1057
   },
   "go": {
     "closed": 221,
@@ -35,14 +35,14 @@
     "total": 48
   },
   "python": {
-    "closed": 6838,
-    "merged": 6439,
-    "total": 7248
+    "closed": 6844,
+    "merged": 6445,
+    "total": 7257
   },
   "python-c": {
-    "closed": 633,
-    "merged": 545,
-    "total": 727
+    "closed": 637,
+    "merged": 549,
+    "total": 729
   },
   "ruby": {
     "closed": 26,

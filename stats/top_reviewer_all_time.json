@@ -49,11 +49,11 @@
     "julia": 0,
     "nodejs": 0,
     "perl": 0,
-    "python": 66,
+    "python": 67,
     "python-c": 17,
     "ruby": 2,
     "rust": 7,
-    "total": 1578
+    "total": 1579
   },
   "dopplershift": {
     "R": 0,
@@ -91,11 +91,11 @@
     "julia": 2,
     "nodejs": 7,
     "perl": 3,
-    "python": 3734,
+    "python": 3735,
     "python-c": 104,
     "ruby": 17,
     "rust": 60,
-    "total": 7507
+    "total": 7508
   },
   "scopatz": {
     "R": 0,
@@ -134,9 +134,9 @@
     "nodejs": 46,
     "perl": 0,
     "python": 447,
-    "python-c": 143,
+    "python-c": 146,
     "ruby": 1,
     "rust": 126,
-    "total": 2151
+    "total": 2154
   }
 }
