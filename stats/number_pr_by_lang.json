@@ -2,7 +2,7 @@
   "R": {
     "closed": 762,
     "merged": 702,
-    "total": 796
+    "total": 797
   },
   "c-cpp": {
     "closed": 916,
@@ -35,14 +35,14 @@
     "total": 48
   },
   "python": {
-    "closed": 6844,
-    "merged": 6445,
-    "total": 7257
+    "closed": 6846,
+    "merged": 6447,
+    "total": 7267
   },
   "python-c": {
-    "closed": 637,
-    "merged": 549,
-    "total": 729
+    "closed": 638,
+    "merged": 550,
+    "total": 730
   },
   "ruby": {
     "closed": 26,
