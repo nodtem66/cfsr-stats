@@ -2,12 +2,12 @@
   "R": {
     "closed": 762,
     "merged": 702,
-    "total": 797
+    "total": 799
   },
   "c-cpp": {
     "closed": 916,
     "merged": 821,
-    "total": 1057
+    "total": 1058
   },
   "go": {
     "closed": 221,
@@ -35,13 +35,13 @@
     "total": 48
   },
   "python": {
-    "closed": 6846,
+    "closed": 6849,
     "merged": 6447,
-    "total": 7267
+    "total": 7275
   },
   "python-c": {
-    "closed": 638,
-    "merged": 550,
+    "closed": 639,
+    "merged": 551,
     "total": 730
   },
   "ruby": {
@@ -52,6 +52,6 @@
   "rust": {
     "closed": 490,
     "merged": 459,
-    "total": 542
+    "total": 543
   }
 }

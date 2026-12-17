@@ -22,10 +22,10 @@
     "nodejs": 0,
     "perl": 0,
     "python": 4,
-    "python-c": 1,
+    "python-c": 2,
     "ruby": 0,
     "rust": 1,
-    "total": 22
+    "total": 23
   },
   "isuruf": {
     "R": 1,
@@ -77,11 +77,11 @@
     "julia": 0,
     "nodejs": 1,
     "perl": 0,
-    "python": 393,
+    "python": 392,
     "python-c": 10,
     "ruby": 0,
     "rust": 11,
-    "total": 449
+    "total": 448
   },
   "pavelzw": {
     "R": 0,
