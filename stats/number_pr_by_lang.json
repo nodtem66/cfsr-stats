@@ -7,7 +7,7 @@
   "c-cpp": {
     "closed": 916,
     "merged": 821,
-    "total": 1058
+    "total": 1059
   },
   "go": {
     "closed": 221,
@@ -35,9 +35,9 @@
     "total": 48
   },
   "python": {
-    "closed": 6849,
-    "merged": 6447,
-    "total": 7275
+    "closed": 6859,
+    "merged": 6456,
+    "total": 7293
   },
   "python-c": {
     "closed": 639,
@@ -50,7 +50,7 @@
     "total": 26
   },
   "rust": {
-    "closed": 490,
+    "closed": 491,
     "merged": 459,
     "total": 543
   }
