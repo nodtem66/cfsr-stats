@@ -1,18 +1,18 @@
 {
   "R": {
-    "closed": 762,
+    "closed": 764,
     "merged": 702,
-    "total": 799
+    "total": 803
   },
   "c-cpp": {
     "closed": 916,
     "merged": 821,
-    "total": 1059
+    "total": 1060
   },
   "go": {
     "closed": 221,
     "merged": 202,
-    "total": 235
+    "total": 239
   },
   "java": {
     "closed": 56,
@@ -32,17 +32,17 @@
   "perl": {
     "closed": 45,
     "merged": 32,
-    "total": 48
+    "total": 49
   },
   "python": {
-    "closed": 6859,
+    "closed": 6861,
     "merged": 6456,
-    "total": 7293
+    "total": 7307
   },
   "python-c": {
     "closed": 639,
     "merged": 551,
-    "total": 730
+    "total": 734
   },
   "ruby": {
     "closed": 26,
