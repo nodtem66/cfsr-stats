@@ -7,11 +7,11 @@
     "julia": 1,
     "nodejs": 13,
     "perl": 0,
-    "python": 108,
+    "python": 107,
     "python-c": 12,
     "ruby": 0,
     "rust": 22,
-    "total": 171
+    "total": 170
   },
   "hmaarrfk": {
     "R": 0,
@@ -35,11 +35,11 @@
     "julia": 0,
     "nodejs": 3,
     "perl": 0,
-    "python": 35,
+    "python": 34,
     "python-c": 2,
     "ruby": 0,
     "rust": 2,
-    "total": 43
+    "total": 42
   },
   "matthewfeickert": {
     "R": 0,
@@ -86,16 +86,16 @@
   "pavelzw": {
     "R": 0,
     "c-cpp": 2,
-    "go": 7,
+    "go": 6,
     "java": 0,
     "julia": 0,
     "nodejs": 3,
     "perl": 0,
-    "python": 22,
+    "python": 21,
     "python-c": 0,
     "ruby": 0,
-    "rust": 30,
-    "total": 87
+    "rust": 29,
+    "total": 85
   },
   "traversaro": {
     "R": 1,
