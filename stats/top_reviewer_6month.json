@@ -11,7 +11,7 @@
     "python-c": 0,
     "ruby": 0,
     "rust": 0,
-    "total": 30
+    "total": 29
   },
   "eunos-1128": {
     "R": 0,
@@ -21,8 +21,8 @@
     "julia": 1,
     "nodejs": 13,
     "perl": 0,
-    "python": 107,
-    "python-c": 12,
+    "python": 106,
+    "python-c": 13,
     "ruby": 0,
     "rust": 22,
     "total": 171
@@ -49,11 +49,11 @@
     "julia": 0,
     "nodejs": 0,
     "perl": 0,
-    "python": 83,
+    "python": 81,
     "python-c": 7,
     "ruby": 0,
     "rust": 0,
-    "total": 93
+    "total": 91
   },
   "mgorny": {
     "R": 0,
@@ -63,11 +63,11 @@
     "julia": 0,
     "nodejs": 2,
     "perl": 0,
-    "python": 32,
+    "python": 35,
     "python-c": 6,
     "ruby": 0,
     "rust": 4,
-    "total": 58
+    "total": 61
   },
   "ocefpaf": {
     "R": 3,
@@ -77,11 +77,11 @@
     "julia": 0,
     "nodejs": 1,
     "perl": 0,
-    "python": 351,
+    "python": 349,
     "python-c": 9,
     "ruby": 0,
     "rust": 10,
-    "total": 402
+    "total": 400
   },
   "pavelzw": {
     "R": 0,
@@ -91,11 +91,11 @@
     "julia": 0,
     "nodejs": 3,
     "perl": 0,
-    "python": 21,
+    "python": 20,
     "python-c": 0,
     "ruby": 0,
     "rust": 26,
-    "total": 80
+    "total": 79
   },
   "traversaro": {
     "R": 1,

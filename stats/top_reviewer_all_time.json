@@ -11,7 +11,7 @@
     "python-c": 11,
     "ruby": 0,
     "rust": 0,
-    "total": 707
+    "total": 708
   },
   "bgruening": {
     "R": 117,
@@ -43,7 +43,7 @@
   },
   "chrisburr": {
     "R": 6,
-    "c-cpp": 24,
+    "c-cpp": 26,
     "go": 6,
     "java": 1,
     "julia": 0,
@@ -53,7 +53,7 @@
     "python-c": 17,
     "ruby": 2,
     "rust": 7,
-    "total": 1581
+    "total": 1583
   },
   "dopplershift": {
     "R": 0,
