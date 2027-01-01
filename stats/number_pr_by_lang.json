@@ -1,8 +1,8 @@
 {
   "R": {
-    "closed": 791,
-    "merged": 729,
-    "total": 818
+    "closed": 792,
+    "merged": 730,
+    "total": 819
   },
   "c-cpp": {
     "closed": 921,
@@ -25,8 +25,8 @@
     "total": 8
   },
   "nodejs": {
-    "closed": 144,
-    "merged": 93,
+    "closed": 145,
+    "merged": 94,
     "total": 155
   },
   "perl": {
@@ -35,9 +35,9 @@
     "total": 49
   },
   "python": {
-    "closed": 6889,
-    "merged": 6482,
-    "total": 7403
+    "closed": 6890,
+    "merged": 6483,
+    "total": 7406
   },
   "python-c": {
     "closed": 642,
@@ -52,6 +52,6 @@
   "rust": {
     "closed": 493,
     "merged": 460,
-    "total": 554
+    "total": 555
   }
 }

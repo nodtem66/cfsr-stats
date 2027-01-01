@@ -32136,7 +32136,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 33289,Adding historia,CodyCBakerPhD,True,review-requested;python,ocefpaf,2026-05-11 18:09:14+00:00,2026-05-10 19:34:03+00:00,2026-05-11 18:09:14+00:00
 33290,Add mars-earth recipe,edithatogo,False,,,,2026-05-10 20:33:39+00:00,2026-12-08 01:24:12+00:00
 33291,Add intel-linux-npu-driver recipe,hmaarrfk,True,,hmaarrfk,2026-05-24 02:54:37+00:00,2026-05-10 21:14:19+00:00,2026-05-24 02:54:37+00:00
-33292,Add build scripts and recipe for bmad-method-test-architecture-enterp…,killua156,False,nodejs;review-requested,,,2026-05-10 23:10:28+00:00,
+33292,Add build scripts and recipe for bmad-method-test-architecture-enterp…,killua156,True,nodejs;review-requested,jaimergp,2027-01-01 12:29:04+00:00,2026-05-10 23:10:28+00:00,2027-01-01 12:29:04+00:00
 33293,Add genesis-world and dependencies,jeongseok-meta,True,review-requested;python-c,traversaro,2026-09-12 12:57:17+00:00,2026-05-10 23:30:01+00:00,2026-09-12 12:57:17+00:00
 33294,Add recipe for agent-memory-guard (OWASP AI agent memory security tool),vgudur-dev,False,,,,2026-05-11 02:14:17+00:00,
 33295,Add zsh-jupyter-kernel v3.5.1,eunos-1128,True,review-requested;python,pavelzw,2026-07-07 06:32:47+00:00,2026-05-11 03:56:33+00:00,2026-07-07 06:32:47+00:00
@@ -35254,7 +35254,7 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 36429,Add statsforge,millsks,False,review-requested;python,,,2026-12-28 22:53:57+00:00,
 36430,Add r-phonics,ARUNNS1,False,R;review-requested,,,2026-12-28 23:44:03+00:00,
 36431,Add ciada,kimitonatsu,False,review-requested;python,,,2026-12-29 03:30:01+00:00,
-36432,Adding r-jupyter.progress and jupyterlab-r-progress,romainfrancois,False,R;review-requested;python,,,2026-12-29 07:23:54+00:00,
+36432,Adding r-jupyter.progress and jupyterlab-r-progress,romainfrancois,True,R;review-requested;python,dbast,2026-12-31 14:32:41+00:00,2026-12-29 07:23:54+00:00,2026-12-31 14:32:41+00:00
 36433,Add r-dotenv,Aeriss99,True,R;review-requested,dbast,2026-12-30 22:04:53+00:00,2026-12-29 09:04:36+00:00,2026-12-30 22:04:53+00:00
 36434,Adding apollume-cglib,zakarm,False,review-requested;python,,,2026-12-29 12:35:25+00:00,
 36435,Adding glosseval,ChouYuanjue,False,staged-recipes;review-requested,,,2026-12-29 12:42:55+00:00,
@@ -35290,3 +35290,13 @@ number,title,author,merged,labels,merged_by,merged_at,created_at,closed_at
 36465,Add ptydy and fast-acbf,chiahao3,False,review-requested;python,,,2026-12-31 03:03:03+00:00,
 36466,Adding modo-sim,CLICKPCLICK,False,staged-recipes;review-requested;python,,,2026-12-31 09:17:57+00:00,
 36467,Add kanti-tts,sarebots,False,,,,2026-12-31 09:42:12+00:00,
+36468,Adding mcharness,renato-umeton,False,staged-recipes;review-requested,,,2026-12-31 14:49:17+00:00,
+36469,Add seal recipe,mmatous,False,,,,2026-12-31 15:48:30+00:00,
+36470,Adding tipiti v1.11.0,samuraisatoshi,False,staged-recipes;review-requested,,,2026-12-31 16:49:00+00:00,
+36471,Add cohere-melody to conda-forge,MridulS,False,review-requested;python-rust,,,2026-12-31 17:40:22+00:00,
+36472,Adding parabok v1.2.1,samuraisatoshi,False,staged-recipes;review-requested,,,2026-12-31 19:22:18+00:00,
+36473,Add enhlib,synapticarbors,False,review-requested;python,,,2027-01-01 02:09:41+00:00,
+36474,Adding gdsfill,MrAbhi19,False,review-requested;rust,,,2027-01-01 07:20:55+00:00,
+36475,Add cnmaps-data 1.1.2,Clarmy,False,review-requested;python,,,2027-01-01 09:45:12+00:00,
+36476,Adding r-jupyter.run and jupyterlab-r-run,romainfrancois,False,R;review-requested,,,2027-01-01 13:52:17+00:00,
+36477,Add pyemt 0.4.0,intLyc,False,review-requested;python,,,2027-01-01 14:16:19+00:00,
