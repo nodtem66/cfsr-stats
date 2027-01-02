@@ -66,15 +66,15 @@
     "submission_rate": 6.86
   },
   "2026": {
-    "acceptance": 2756,
-    "acceptance_rate": 7.56,
+    "acceptance": 2796,
+    "acceptance_rate": 7.67,
     "submission": 4087,
     "submission_rate": 11.21
   },
   "2027": {
-    "acceptance": 0,
-    "acceptance_rate": 0.0,
-    "submission": 5,
-    "submission_rate": 5.0
+    "acceptance": 1,
+    "acceptance_rate": 0.73,
+    "submission": 19,
+    "submission_rate": 13.79
   }
 }
